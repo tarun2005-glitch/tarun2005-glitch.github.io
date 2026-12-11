@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "com.tarun.pitslots",
+        "sha256_cert_fingerprints": ["B4:99:39:CA:E0:8D:47:29:A1:B7:50:EE:C7:6C:3C:B2:0B:7B:59:78:F7:20:CA:41:E7:B1:70:26:16:66:77:D1"]
+      }
+    }]
